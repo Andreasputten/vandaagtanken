@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T14:30:12.051042+00:00",
-  "brent_usd": 83.33,
-  "brent_change_pct": -17.8,
+  "updated": "2026-12-24T14:30:35.478631+00:00",
+  "brent_usd": 93.05,
+  "brent_change_pct": 11.7,
   "predicted_pump": 2.551,
   "pump_voor_gebruiker": 2.3,
   "station_korting": 0.25,
@@ -10,39 +10,39 @@
   "nieuws": null,
   "forecast": [
     {
-      "date": "2026-12-24",
-      "brent_proj": 82.34,
-      "gla_proj": 2.549,
-      "pump_proj": 2.3,
-      "changed": false
-    },
-    {
       "date": "2026-12-25",
-      "brent_proj": 81.54,
-      "gla_proj": 2.548,
+      "brent_proj": 93.76,
+      "gla_proj": 2.552,
       "pump_proj": 2.3,
       "changed": false
     },
     {
       "date": "2026-12-26",
-      "brent_proj": 80.9,
-      "gla_proj": 2.547,
+      "brent_proj": 94.33,
+      "gla_proj": 2.553,
       "pump_proj": 2.3,
       "changed": false
     },
     {
       "date": "2026-12-27",
-      "brent_proj": 80.39,
-      "gla_proj": 2.546,
+      "brent_proj": 94.79,
+      "gla_proj": 2.554,
       "pump_proj": 2.3,
       "changed": false
     },
     {
       "date": "2026-12-28",
-      "brent_proj": 79.98,
-      "gla_proj": 2.545,
-      "pump_proj": 2.29,
+      "brent_proj": 95.15,
+      "gla_proj": 2.555,
+      "pump_proj": 2.31,
       "changed": true
+    },
+    {
+      "date": "2026-12-29",
+      "brent_proj": 95.44,
+      "gla_proj": 2.555,
+      "pump_proj": 2.31,
+      "changed": false
     }
   ],
   "breakdown": {
