@@ -1,47 +1,47 @@
 {
-  "updated": "2026-12-30T14:47:19.137187+00:00",
-  "brent_usd": 93.05,
-  "brent_change_pct": 11.7,
+  "updated": "2026-12-31T14:58:21.117711+00:00",
+  "brent_usd": 88.09,
+  "brent_change_pct": -2.5,
   "predicted_pump": 2.551,
   "pump_voor_gebruiker": 2.3,
   "station_korting": 0.25,
-  "advies": "maakt_niet_uit",
-  "reden": "De pompprijs blijft naar verwachting stabiel de komende dagen.",
+  "advies": "nee",
+  "reden": "De pompprijs wordt naar verwachting -0.2% lager de komende dagen.",
   "nieuws": null,
   "forecast": [
     {
-      "date": "2026-12-31",
-      "brent_proj": 93.76,
-      "gla_proj": 2.552,
-      "pump_proj": 2.3,
-      "changed": false
-    },
-    {
       "date": "2027-01-01",
-      "brent_proj": 94.33,
-      "gla_proj": 2.553,
+      "brent_proj": 86.87,
+      "gla_proj": 2.549,
       "pump_proj": 2.3,
       "changed": false
     },
     {
       "date": "2027-01-02",
-      "brent_proj": 94.79,
-      "gla_proj": 2.554,
+      "brent_proj": 85.89,
+      "gla_proj": 2.547,
       "pump_proj": 2.3,
       "changed": false
     },
     {
       "date": "2027-01-03",
-      "brent_proj": 95.15,
-      "gla_proj": 2.555,
-      "pump_proj": 2.31,
-      "changed": true
+      "brent_proj": 85.11,
+      "gla_proj": 2.546,
+      "pump_proj": 2.3,
+      "changed": false
     },
     {
       "date": "2027-01-04",
-      "brent_proj": 95.44,
-      "gla_proj": 2.555,
-      "pump_proj": 2.31,
+      "brent_proj": 84.48,
+      "gla_proj": 2.545,
+      "pump_proj": 2.29,
+      "changed": true
+    },
+    {
+      "date": "2027-01-05",
+      "brent_proj": 83.98,
+      "gla_proj": 2.544,
+      "pump_proj": 2.29,
       "changed": false
     }
   ],
